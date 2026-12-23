@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qr-generator-dsm.pages.dev/sitemap.xml
